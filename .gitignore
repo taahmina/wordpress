@@ -1,0 +1,21 @@
+# WordPress core files
+wp-admin/
+wp-includes/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# WordPress uploads
+wp-content/uploads/
+
+# Sensitive config file
+wp-config.php
+
+# Node/PHP packages
+node_modules/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
